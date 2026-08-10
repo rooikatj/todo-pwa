@@ -46,7 +46,7 @@ export default function TaskSection({
 
   const cardStyle: CSSProperties = scrollable
     ? styles.card
-    : { ...styles.card, height: 'auto' };
+    : { ...styles.card, height: 'auto', minHeight: 'unset', flexShrink: 0 };
   const listStyle: CSSProperties = scrollable
     ? styles.list
     : { ...styles.list, flex: 'none', overflowY: 'visible' };
