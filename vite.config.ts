@@ -14,21 +14,27 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
         runtimeCaching: [
           {
-            urlPattern: /^https:\/\/date\.nager\.at\/api\/.*/i,
+            // Daily digest JSON from the digest-data branch: always try the
+            // network first, fall back to the last copy when offline.
+            urlPattern: /^https:\/\/raw\.githubusercontent\.com\/rooikatj\/todo-pwa\/digest-data\/.*/i,
             handler: 'NetworkFirst',
             options: {
-              cacheName: 'nager-api-cache',
+              cacheName: 'digest-cache',
+              networkTimeoutSeconds: 5,
               expiration: {
-                maxEntries: 10,
-                maxAgeSeconds: 60 * 60 * 24 * 30,
+                maxEntries: 5,
+                maxAgeSeconds: 60 * 60 * 24 * 14,
               },
             },
           },
         ],
       },
       manifest: {
-        name: 'To-Do',
-        short_name: 'To-Do',
+        // Display name only. start_url and scope must stay /todo-pwa/: with no
+        // manifest id, Chrome identifies the installed app by start_url, so
+        // changing it would orphan the pinned home-screen shortcut.
+        name: 'Pocket',
+        short_name: 'Pocket',
         start_url: '/todo-pwa/',
         scope: '/todo-pwa/',
         display: 'standalone',
