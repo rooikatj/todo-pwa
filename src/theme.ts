@@ -14,14 +14,11 @@ export const colors = {
   detailBg: '#F5F7FA',
   dangerBg: '#F3E4E4',
   dangerText: '#9B4444',
-  dangerBorder: '#D9A5A5',
-  home: '#B1743E',
-  weekday: '#3E7CB1',
-  weekend: '#5B8C5A',
-  // Sub-section accent colors (used inside cycle tabs)
+  selectedBg: '#E8EAF0',
+  scrim: 'rgba(28,37,48,0.35)',
+  // To-Do categories
   work: '#3E7CB1',
-  me: '#7B5EA7',
-  cycleHome: '#5B8C5A',
+  personal: '#7B5EA7',
 } as const;
 
 export const fonts = {
