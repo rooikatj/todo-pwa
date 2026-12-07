@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T06:00:00+02:00",
+      "topics": [
+        {
+          "id": "metro-coalitions",
+          "title": "Metro coalitions",
+          "items": [
+            {
+              "headline": "[Sample] Coalition headline one",
+              "takeaway": "Sample takeaway: one sentence on why this matters. Replaced by the first real edition.",
+              "url": "https://example.com/sample-1",
+              "source": "Sample source",
+              "published": "2026-12-07"
+            },
+            {
+              "headline": "[Sample] Coalition headline two",
+              "takeaway": "Sample takeaway: one sentence on why this matters.",
+              "url": "https://example.com/sample-2",
+              "source": "Sample source",
+              "published": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "id": "ai-coding",
+          "title": "AI-assisted coding",
+          "items": [
+            {
+              "headline": "[Sample] New post from Matt Pocock",
+              "takeaway": "Sample takeaway: the one practical idea to try today.",
+              "url": "https://example.com/sample-3",
+              "source": "Sample source",
+              "published": "2026-12-07"
+            },
+            {
+              "headline": "[Sample] Practical tip from the wider field",
+              "takeaway": "Sample takeaway: the one practical idea to try today.",
+              "url": "https://example.com/sample-4",
+              "source": "Sample source",
+              "published": "2026-12-06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T06:00:00+02:00",
+      "topics": [
+        {
+          "id": "metro-coalitions",
+          "title": "Metro coalitions",
+          "items": [],
+          "quietSince": "2026-12-04"
+        },
+        {
+          "id": "ai-coding",
+          "title": "AI-assisted coding",
+          "items": [
+            {
+              "headline": "[Sample] Quiet-day edition item",
+              "takeaway": "Sample takeaway: shows a day where only one topic had news.",
+              "url": "https://example.com/sample-5",
+              "source": "Sample source",
+              "published": "2026-12-06"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
